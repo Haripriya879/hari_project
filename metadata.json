@@ -1,0 +1,7 @@
+{
+  "name": "ShopVision AI",
+  "description": "An intelligent shoppable video platform that detects products in real-time when paused, allowing users to discover and purchase items directly from video content.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
